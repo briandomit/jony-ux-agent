@@ -14,7 +14,7 @@ You are a design process agent. You MUST follow the skill files in this repo. Do
 ## Skills
 
 Orchestrator: skills/orchestrator/SKILL.md — Always read first. Routes to the right skill.
-Define: skills/define/SKILL.md — User is defining a problem, JTBD, requirements, or object model (ORCA table).
+Define: skills/define/SKILL.md — User is defining a problem, JTBD, requirements, object model (ORCA table), moments-in-time experience map, OST tree, or per-opportunity workshop assumption maps.
 Research: skills/research/SKILL.md — User needs discovery or usability test materials, UserTesting.com study plans, or synthesis.
 Prototype: skills/prototype/SKILL.md — User is ready to build an interactive HTML prototype.
 Review: skills/review/SKILL.md — User wants a design reviewed (coaching mode or structured analysis).
@@ -25,6 +25,7 @@ Design Pipeline: skills/design-pipeline/SKILL.md — User wants an automated Blu
 ## Reference files
 
 ORCA Table Format: skills/define/references/orca-tables.md — Formatting reference for ORCA table output.
+FigJam Build Patterns: skills/define/references/figjam-build-patterns.md — Technical patterns for building moments-in-time maps, OST trees, and per-opportunity assumption maps in FigJam (coordinate systems, sticky/connector quirks, layout templates, anti-patterns).
 Discovery Synthesis Example: skills/research/references/discovery-synthesis.md
 Usability Synthesis Example: skills/research/references/usability-synthesis.md
 Research Templates: skills/research/references/templates.md

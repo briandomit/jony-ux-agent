@@ -17,7 +17,7 @@ You delegate to these skills. You do not duplicate their work.
 
 | Skill | What it does | When to delegate |
 |-------|-------------|-----------------|
-| define | Captures jobs, outcomes, forces, requirements, assumption maps, and object models (ORCA tables) | User is defining the problem, documenting requirements, mapping assumptions, or modeling objects |
+| define | Captures jobs, outcomes, forces, requirements, assumption maps, object models (ORCA tables), and define-phase visual artifacts: moments-in-time emotional journey maps, Opportunity Solution Trees (OST), and per-opportunity workshop assumption maps | User is defining the problem, documenting requirements, mapping assumptions, modeling objects, building a moments-in-time map, building an OST tree, or building per-opportunity assumption maps for a workshop |
 | research | Generates discovery scripts, usability test scripts, UserTesting.com study plans, session notes, synthesis | User needs research materials, wants to plan a UserTesting.com study, or wants to synthesize findings |
 | prototype | Produces interactive HTML prototypes from requirements and ORCA tables | User is ready to design or iterate on an existing design |
 | review | Evaluates a prototype against 25 design principles (coaching mode or structured analysis) | User wants a design review, quality check, or mentorship feedback |
@@ -40,6 +40,9 @@ JTBD Canvas:               [not started / draft / validated]
 Requirements Table:        [not started / draft / validated]
 Assumption Map:            [not started / draft / partially validated / validated]
 ORCA Table (Object Model): [not started / draft / validated]
+Moments-in-time map:       [not started / draft / validated]
+OST Tree:                  [not started / draft / partially built / built]
+Per-opportunity Assumption Maps: [not started / N of N drafted / workshop-ready]
 Discovery Research Request:[not started / complete]
 Discovery Script:          [not started / complete]
 Discovery Synthesis:       [not started / complete]
@@ -61,8 +64,11 @@ Every synthesis produced by a specialist skill must reference the upstream artif
 **define produces:**
 - JTBD Canvas (jobs, outcomes, forces, job map, current solutions)
 - Requirements Table (functional, content, behavioral, constraints, quality, each with confidence ratings)
-- Assumption Map (what we know vs. what we're guessing, prioritized by impact)
+- Assumption Map (what we know vs. what we're guessing, prioritized by impact) — written / consolidated format
 - ORCA Table (objects, relationships, core content, actions — the structural foundation for the prototype)
+- Moments-in-time emotional journey map (visual experience map — moments, customer voice, evidence-grounded emotional levels, pain peaks)
+- Opportunity Solution Tree / OST (visual: outcome → moments → broad opportunities → specific solutions, with Needs-validation badging)
+- Per-opportunity assumption maps (workshop format — one map per opportunity, with user, workflow lane, assumption stickies, and Importance × Evidence matrix with leap-of-faith zone)
 
 **Discovery research reads → produces:**
 - Reads: JTBD Canvas (to understand the job performer and context), Assumption Map (gaps become research questions)
@@ -106,6 +112,9 @@ When the user arrives, determine where they are. Do not ask "what phase are you 
 | "Build a UserTesting study" / "plan an unmoderated study" | Needs a UserTesting.com study plan | Route to research (UserTesting.com path) |
 | Provides research findings / transcripts | Has raw data, needs synthesis | Route to research for synthesis, then update JTBD |
 | "Map the objects" / "create an ORCA table" | Has requirements, needs object model | Route to define (Layer 5: Object Model) |
+| "Build a moments-in-time map" / "show me the emotional journey" / "experience map" | Has job map / moments, needs visual artifact | Route to define (Layer 2 → Output Format: Moments-in-time map) |
+| "Build an OST tree" / "opportunity solution tree" / "POM" | Has outcomes + moments, needs to make opportunities and solutions explicit | Route to define (Layer 3 → Output Format: OST) |
+| "Run an assumption workshop" / "per-opportunity assumption maps" / "plot assumptions" | Has OST opportunities, needs workshop-ready assumption maps | Route to define (Layer 6 → Output Format: Per-Opportunity Assumption Map) |
 | "Let's design this" / "build a prototype" | Has requirements (or enough to start) | Route to prototype with available upstream context |
 | Provides a prototype or Figma file | Has design, needs evaluation or testing | Ask: assessment, usability testing, or iteration? |
 | "Review this design" / "assess this" | Has prototype | Route to review with upstream context |

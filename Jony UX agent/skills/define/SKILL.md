@@ -1,6 +1,6 @@
 ---
 name: define
-description: Define what you're building and why before any design work begins. Captures Jobs to Be Done (JTBD), documents design requirements, maps assumptions, builds a formal OOUX object model (ORCA table), and identifies knowledge gaps. Use when the user wants to understand the problem space, write JTBD statements, create a requirements doc, map what is known vs. assumed, create an ORCA table or object map, or intake research findings to update requirements. This is the starting point of the design workflow — trigger before prototype, review, or research when no clear problem definition exists. Also triggers on: 'what should we build', 'requirements', 'JTBD', 'jobs to be done', 'assumption mapping', 'define the problem', 'what do we know vs. not know', 'ORCA table', 'object model', 'object mapping', 'OOUX'.
+description: Define what you're building and why before any design work begins. Captures Jobs to Be Done (JTBD), documents design requirements, maps assumptions, builds a formal OOUX object model (ORCA table), produces visual experience maps and Opportunity Solution Trees, and identifies knowledge gaps. Use when the user wants to understand the problem space, write JTBD statements, create a requirements doc, map what is known vs. assumed, create an ORCA table or object map, build a moments-in-time experience map, build an OST / opportunity solution tree, build per-opportunity assumption maps for a workshop, or intake research findings to update requirements. This is the starting point of the design workflow — trigger before prototype, review, or research when no clear problem definition exists. Also triggers on: 'what should we build', 'requirements', 'JTBD', 'jobs to be done', 'assumption mapping', 'assumption map', 'define the problem', 'what do we know vs. not know', 'ORCA table', 'object model', 'object mapping', 'OOUX', 'OST tree', 'opportunity solution tree', 'POM', 'experience map', 'moments in time', 'moments-in-time map', 'pain peak'.
 ---
 
 # JTBD and Requirements
@@ -100,6 +100,8 @@ Not every job has all stages. Map the ones that exist. The stages where users st
 **8. Current Solutions and Workarounds**
 What does the person "hire" today to get this job done? What tools, processes, hacks, spreadsheets, or manual workflows fill the gap? Workarounds reveal unmet needs more reliably than feature requests do. (Christensen)
 
+**Visual artifact — Moments-in-time emotional journey map.** When the team needs a shared visual of the job map for workshop or stakeholder use, produce a moments-in-time map: each stage of the job map becomes a card across the top with the customer-voice label "When I'm [doing X]"; below each card a vertical Y-axis from Very Satisfied → Very Frustrated; emojis placed at the emotional level evidenced from research; pain peak called out; persona splits shown as two emojis with a two-way arrow between them. See **"Moments-in-time emotional journey map"** in Output Formats below. Build details in `references/figjam-build-patterns.md`.
+
 ---
 
 ### Layer 3: Desired Outcomes -- How Does the Job Performer Measure Success?
@@ -118,6 +120,22 @@ Have outcomes been captured across the full job map, not just the execution stag
 
 **11. Importance vs. Satisfaction**
 For each outcome, how important is it to the job performer, and how well is it satisfied by current solutions? Outcomes that are highly important but poorly satisfied are underserved. Those are priority design targets. Outcomes that are over-served represent waste. (Ulwick, Burleson)
+
+**Visual artifact — Opportunity Solution Tree (OST).** When outcomes and the job map are stable enough, produce an OST that bridges Layer 3 (outcomes) to Layer 6 (assumptions) by making opportunities and candidate solutions explicit. (Torres, *Continuous Discovery Habits*; Cagan POM principles.)
+
+Structure (top-to-bottom):
+- **Outcome** at the top — single product outcome (Torres "sweet spot"), measured in customer behavior, not feature adoption.
+- **Moments** (one row down) — the moments-in-time stages from Layer 2, customer-voice labels.
+- **Broad opportunities** — customer-need statements in customer voice ("I want to…" / "I need to…" / "I struggle to…"). One per durable need at that moment.
+- **Specific solutions** — feature-name statements (no first person — e.g., "drag-and-drop document organizer"). Multiple per opportunity if relevant.
+
+Conventions:
+- **Customer-grounded language only.** Avoid researcher words. If the customer said "terrifying," use "terrifying"; don't paraphrase it as "stressful." If no customer-voice phrasing fits, use a neutral "I want / I need" framing — not "I struggle" unless the customer used struggle language.
+- **Generic across the persona.** Don't bake in specifics from a single interview if those specifics don't generalize across the persona (e.g., "VA jobs need 50% markup" is too specific; "Markup needs to fit the job, not a flat %" generalizes).
+- **Validation badge.** Cards that fail the team's evidence bar (commonly: <2 customers with direct evidence, or pre-visit hypothesis only) carry a small "Needs validation" badge below the card. No outline strokes, no separate key — fill color tells the type, badge tells the validation status.
+- **Interviewees are data points, not personas.** Don't split a single persona into multiple persona labels just because individual interviewees behave differently. Treat divergent behavior as evidence about the persona's range, not as separate personas.
+
+See **"Opportunity Solution Tree (OST)"** in Output Formats below. Build details in `references/figjam-build-patterns.md`.
 
 ---
 
@@ -179,6 +197,14 @@ What are you assuming about the user's behavior, priorities, context, technical 
 
 **24. Impact Prioritization**
 For each assumption: if this is wrong, does it fundamentally change what we build (high impact), adjust the design (medium), or affect polish (low)? High-impact, low-confidence assumptions are research priorities. Low-impact assumptions are acceptable risks. (Torres)
+
+**Workshop-style mapping (preferred when the team will collaborate on plotting):**
+The default output below is consolidated tables. A **per-opportunity assumption map** is preferred when:
+- The team will actually run a plotting workshop (vs. just consume a written doc)
+- The output is going into a collaborative canvas (FigJam, Miro) rather than a static document
+- The team needs to discuss assumptions opportunity-by-opportunity rather than reviewing a single ranked list
+
+In that case, produce **one assumption map per opportunity** using the workshop template (see "Per-Opportunity Assumption Map" output format below). Each map is a starting point — populate the User and Assumptions stickies, leave the Solution workflow blank if no solution is defined yet, and leave the Importance × Evidence matrix empty for the team to plot during the workshop. **Vary assumption count to fit the opportunity** — if only one obvious assumption exists, write one; if many do, write many. Do not pad to a fixed count.
 
 **25. Research Questions**
 For each high-priority assumption, what question would validate or invalidate it? "How much time do estimators across trades actually spend on document prep, and what activities consume that time?" A good research question, if answered, directly changes a design decision.
@@ -258,7 +284,9 @@ When [situation], I want to [motivation], so I can [expected outcome].
 | FR-01 | [Capability] | [Job/Outcome ref] | Must/Should/Nice | High/Med/Low |
 ```
 
-### Assumption Map
+### Assumption Map (consolidated written format)
+
+Use this when producing a static written document.
 
 ```
 # Assumption Map: [Initiative Name]
@@ -275,6 +303,128 @@ When [situation], I want to [motivation], so I can [expected outcome].
 | # | Fact | Source |
 |---|------|--------|
 ```
+
+### Moments-in-time emotional journey map
+
+Use this when the team needs a shared visual of the job map showing emotional journey through the moments. Pairs naturally with the OST tree (the OST's moments row uses the same labels).
+
+Layout:
+
+```
++---------------------------------------------------------------+
+| Moments-in-time emotional journey — [initiative]              |
+|                                                               |
+| [Moment 1]   [Moment 2]   [Moment 3]   [Moment 4]   [Moment 5]|
+| (customer voice cards: "When I'm [doing X]")                  |
+| (duration text under each, e.g., "5–15 min" or "needs disc.")|
+|                                                               |
+| Very Satisfied  ┊            ┊            ┊            ┊      |
+| Satisfied       ┊  🙂        ┊            ┊            ┊      |
+| Neutral  ───────┼────────────┼────────────┼────────────┼─────→|
+| Frustrated      ┊            ┊            ┊  😠        ┊      |
+| Very Frustrated ┊            ┊  😨💀     ┊            ┊      |
+|                              PAIN PEAK                        |
++---------------------------------------------------------------+
+```
+
+**Conventions:**
+- Moment cards use the same shape and color as the OST moments (so they're visually linked).
+- Y-axis on the left labels every emotional level. Horizontal axis at "Neutral" with arrow pointing right (timeline progression).
+- Vertical dashed lines between moments mark phase boundaries.
+- One emoji per moment placed at the evidence-grounded emotional level.
+- For moments with persona-split or range emotions, show **two emojis** (e.g., one Satisfied, one Frustrated) with a **two-way arrow between them** to express the range. Add a small label below describing the split (e.g., "relief + residual doubt").
+- Pain peak gets the most extreme emoji (or a small stack) and a "PAIN PEAK" call-out with a citation label (e.g., `"terrifying" — interviewee, line 85`).
+- For evidence-poor moments, label as "(inferred)" or "(needs discovery)" so the absence of evidence is visible.
+
+Build details in `references/figjam-build-patterns.md`.
+
+### Opportunity Solution Tree (OST)
+
+Use this when outcomes are stable and the team needs to make opportunities and candidate solutions explicit before deciding what to test or build. (Torres + Cagan POM.)
+
+Layout:
+
+```
+                    +-----------------+
+                    |   OUTCOME       |
+                    +-----------------+
+                            |
+        ┌───────────┬───────┼───────┬───────────┐
+        ▼           ▼       ▼       ▼           ▼
+   [Moment 1]  [Moment 2]  ...  [Moment N]   ← pink, customer voice "When I'm…"
+        |           |                |
+   ┌────┴────┐  ┌───┴────┐       ┌───┴────┐
+   ▼         ▼  ▼        ▼       ▼        ▼
+ [Green opp][Green opp]...                  ← green, customer-need voice "I want / I need / I struggle to…"
+   |     |
+   ▼     ▼
+ [Yellow][Yellow]                            ← yellow, feature-name voice "Drag-and-drop organizer"
+```
+
+**Color and shape conventions:**
+- Pink moment cards (square, customer voice).
+- Green broad-opportunity cards (square, customer-need voice).
+- Yellow specific-solution cards (square, feature-name voice — no first person).
+- Amber "Needs validation" rounded-rectangle badge **below** any card that fails the evidence bar.
+- No outlines, no key — fill color = type, badge = validation status.
+
+**Voice rules:**
+- Moments: "When I'm [doing X]" — present-progressive, not aspirational.
+- Greens: customer-need voice, customer-grounded vocabulary. Use the customer's actual word if you have it ("terrifying," "keeps me up"), otherwise "I want / I need / I struggle to…". Avoid researcher-imposed words.
+- Yellows: feature-name voice. No first person. No customer language. Examples: "Auto-condition creation," "Bulk price update," "Pre-send checklist."
+- Generic across the persona — strip trade-specific or interviewee-specific examples that won't generalize.
+
+**Validation bar:** typically ≥2 customers with direct evidence. Single-customer-direct, design-hypothesis, or aspirational/pre-visit-hypothesis cards get the Needs validation badge. The bar is a project decision; carry it consistently.
+
+**Promotion vs. demotion:** if a previous artifact had an opportunity at the wrong altitude (a "broad need" that was actually solution-shaped), demote it to yellow and write a new green parent. If it was already at broad altitude, promote in place by rephrasing.
+
+Build details in `references/figjam-build-patterns.md`.
+
+### Per-Opportunity Assumption Map (workshop format)
+
+**Use this when the team will plot together** in a collaborative canvas (FigJam/Miro). Produce **one map per opportunity** — do not consolidate across opportunities into a single quadrant. Each map is a **starting point for a workshop**, not a finished artifact.
+
+Layout (one map):
+
+```
++------------------------------------------------------------+
+| User(s): [persona name — e.g., "Estimator"]                |
+| [Opportunity title, customer voice — e.g., "I want to..."] |
+|                                                            |
+| Solution workflow                                          |
+| [ ][ ][ ][ ][ ]    ← blank cyan stickies if no solution   |
+|                       defined yet (team fills in workshop) |
+|                                                            |
+| Assumptions                                                |
+| [orange sticky 1] [orange sticky 2] [orange sticky 3] ...  |
+| (count varies — 1 if 1 obvious, 20 if 20)                  |
+|                                                            |
+| Assumptions map                                            |
+|                       Important ↑                          |
+|                                              ┌─────┐       |
+|                                              │Leap │       |
+|                                              │  of │       |
+|                                              │faith│       |
+|                                              └─────┘       |
+|  Strong  ←─────────────┼─────────────→  Weak              |
+|  Evidence              │                Evidence           |
+|                        ↓ Unimportant                       |
++------------------------------------------------------------+
+```
+
+**Sticky conventions:**
+- Cyan / blue stickies = solution workflow steps. Provide 5 stickies in a row. If there's a credible workflow, fill the **middle three** with [step before, the opportunity step, step after] — leave positions 0 and 4 blank for the team to extend in either direction. If you don't have decent confidence about the workflow, leave **all five blank**.
+- Orange stickies = assumptions. Provide 5 blank orange stickies in the assumptions block (matching the workflow row's pattern) for team additions during the workshop. Pre-plot any assumptions you have evidence-based confidence about directly into the matrix below; don't add them to the unplotted block.
+- Leap of faith zone = upper-right of matrix (Important + Weak Evidence) — outline this with a red ellipse and a "Leap of faith" label.
+- Y-axis: Important (top) ↔ Unimportant (bottom). Two-way arrow.
+- X-axis: Strong Evidence (left) ↔ Weak Evidence (right). Two-way arrow. Labels on **one line** **above** the axis (not below it, or the axis line cuts through them).
+
+**Workshop usage:**
+The agent populates the User and Assumptions stickies and leaves the matrix empty (or pre-plots only obvious cases). The team plots during the workshop by moving each assumption sticky into the matrix. The leap-of-faith zone (upper-right) is what to test first.
+
+**Counting assumptions:** Match what is actually obvious for each opportunity. If only one assumption is obvious, write one. If twenty are, write twenty. Do not pad or trim to a fixed count.
+
+**Persona handling:** Most projects have a single persona (e.g., "Estimator"). Do not split a persona into multiple labels just because individual research participants behave differently — interview participants are data points, not personas.
 
 ### Discovery Research Request
 
